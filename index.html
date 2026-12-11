@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gerencie seus cartões no NethunsPay">
+  <title>NethunsPay | Cartões</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen bg-slate-100 text-slate-800">
+<div class="lg:flex min-h-screen">
+  <aside class="sidebar text-white lg:fixed lg:inset-y-0 lg:w-64">
+  <a href="index.html" class="sidebar-brand"><span class="brand">≈</span><span><b>Nethuns<span class="text-sky-400">Pay</span></b><small>Seu lugar s2</small></span></a>
+  <div class="sidebar-label">MENU PRINCIPAL</div>
+  <nav class="sidebar-nav" aria-label="Navegação principal">
+    <a class="nav" href="index.html"><span class="nav-icon">▦</span>Dashboard</a>
+    <a class="nav" href="#"><span class="nav-icon">⇄</span>Transações</a>
+    <a class="nav" href="#"><span class="nav-icon">↙</span>Receber</a>
+    <a class="nav" href="#"><span class="nav-icon">↗</span>Pagar</a>
+    <a class="nav active" href="cartoes.html" aria-current="page"><span class="nav-icon">▣</span>Cartões</a>
+    <a class="nav" href="#"><span class="nav-icon">◉</span>Categorias</a>
+    <a class="nav" href="#"><span class="nav-icon">▤</span>Relatórios</a>
+    <a class="nav" href="#"><span class="nav-icon">▧</span>Contas</a>
+    <a class="nav" href="#"><span class="nav-icon">◎</span>Metas</a>
+  </nav>
+  <div class="sidebar-bottom"><a class="nav" href="#"><span class="nav-icon">⚙</span>Configurações</a><div class="plan-card"><b>Plano Essencial</b><p>Mais controle da sua vida financeira.</p><a href="#">Conhecer planos <span>→</span></a></div><div class="sidebar-user"><span class="avatar">VG</span><span><b>Victor Gomes</b><small>Conta pessoal</small></span><span class="user-more">•••</span></div></div>
+</aside>
+
+  <main class="min-w-0 flex-1 p-4 sm:p-6 lg:ml-64 lg:p-8">
+    <header class="flex flex-col xl:flex-row xl:justify-between xl:items-center gap-4 mb-8">
+      <div><p class="text-sm text-slate-500">Organize seus meios de pagamento</p><h1 class="text-3xl font-bold text-slate-900 mt-1">Cartões</h1><p class="text-sm text-slate-500 mt-1">Consulte limites, acompanhe gastos e gerencie seus cartões.</p></div>
+      <div class="flex flex-wrap gap-3"><input class="rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm" placeholder="Buscar no sistema..." aria-label="Buscar no sistema"><div class="rounded-xl bg-white px-3 py-2 flex gap-2 items-center"><span class="avatar">VG</span><span class="text-sm"><b>Victor Gomes</b><small class="block text-slate-500">Conta pessoal</small></span></div></div>
+    </header>
+
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+      <div><h2 class="font-semibold text-lg">Meus cartões</h2><p class="text-sm text-slate-500">Dados fictícios para demonstração.</p></div>
+      <button id="openAddCard" class="rounded-xl bg-sky-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-sky-700">＋ Adicionar cartão</button>
+    </div>
+
+    <section class="grid gap-4 sm:grid-cols-2 2xl:grid-cols-3" id="cardsGrid" aria-label="Lista de cartões">
+      <article class="payment-card card-blue" data-card="1">
+        <div class="flex items-start justify-between"><div><span class="text-xs uppercase tracking-widest text-white/70">NethunsPay</span><p class="mt-1 text-sm text-white/80">Cartão rincipal</p></div></div>
+        <div class="mt-8"><p class="text-xs text-white/70">Número do cartão</p><div class="flex items-center justify-between gap-2"><p class="card-number" data-full="4556 4680 4378 4122">•••• •••• •••• 4122</p><button class="reveal-btn" data-reveal aria-label="Mostrar número do cartão">◉</button></div></div>
+        <div class="mt-5 flex items-end justify-between"><div><p class="text-[10px] uppercase text-white/65">Titular</p><p class="text-sm font-semibold">VICTOR GOMES</p></div><div class="text-right"><p class="text-[10px] uppercase text-white/65">Validade</p><p class="text-sm font-semibold">06/27</p></div><b class="text-xl italic">VISA</b></div>
+        <span class="card-tag">CRÉDITO</span>
+      </article>
+      <article class="payment-card card-purple" data-card="2">
+        <div class="flex items-start justify-between"><div><span class="text-xs uppercase tracking-widest text-white/70">NethunsPay</span><p class="mt-1 text-sm text-white/80">Cartão Virtual</p></div></div>
+        <div class="mt-8"><p class="text-xs text-white/70">Número do cartão</p><div class="flex items-center justify-between gap-2"><p class="card-number" data-full="5272 6429 9382 6295">•••• •••• •••• 6295</p><button class="reveal-btn" data-reveal aria-label="Mostrar número do cartão">◉</button></div></div>
+        <div class="mt-5 flex items-end justify-between"><div><p class="text-[10px] uppercase text-white/65">Titular</p><p class="text-sm font-semibold">VICTOR GOMES</p></div><div class="text-right"><p class="text-[10px] uppercase text-white/65">Validade</p><p class="text-sm font-semibold">01/28</p></div><b class="text-xl italic">mastercard</b></div>
+        <span class="card-tag">DÉBITO</span>
+      </article>
+    </section>
+
+    <section class="grid gap-4 sm:grid-cols-3 mt-6">
+      <article class="metric"><p class="text-sm text-slate-500">Limite total</p><strong id="totalLimit">R$ 8.000,00</strong><small class="text-slate-400">Somatório dos cartões de crédito</small></article>
+      <article class="metric"><p class="text-sm text-slate-500">Fatura atual</p><strong>R$ 1.845,70</strong><small class="bad">Vencimento em 18/10/2026</small></article>
+      <article class="metric"><p class="text-sm text-slate-500">Limite disponível</p><strong id="availableLimit">R$ 5.154,30</strong><small class="good">64% do limite livre</small></article>
+    </section>
+
+    <section class="panel mt-6">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-4">
+        <div><h3 class="font-bold">Movimentações recentes</h3><p class="text-xs text-slate-400 mt-1">Compras realizadas nos cartões</p></div>
+        <select id="transactionFilter" class="rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm" aria-label="Filtrar movimentações"><option value="all">Todos os cartões</option><option value="1">Visa final 4821</option><option value="2">Mastercard final 1936</option></select>
+      </div>
+      <div class="overflow-x-auto"><table class="w-full min-w-[590px] text-sm text-left"><thead class="border-b text-xs uppercase tracking-wide text-slate-400"><tr><th class="py-3">Estabelecimento</th><th>Cartão</th><th>Data</th><th>Status</th><th class="text-right">Valor</th></tr></thead><tbody id="transactionsBody" class="divide-y divide-slate-100">
+        <tr data-card-id="1"><td class="py-4 font-medium">Mercado Central</td><td>Visa •••• 4821</td><td>12/10/2026</td><td><span class="status-paid">Aprovada</span></td><td class="text-right font-semibold">R$ 328,50</td></tr>
+        <tr data-card-id="2"><td class="py-4 font-medium">Posto Avenida</td><td>Mastercard •••• 1936</td><td>11/10/2026</td><td><span class="status-paid">Aprovada</span></td><td class="text-right font-semibold">R$ 180,00</td></tr>
+        <tr data-card-id="1"><td class="py-4 font-medium">Streaming Plus</td><td>Visa •••• 4821</td><td>10/10/2026</td><td><span class="status-paid">Aprovada</span></td><td class="text-right font-semibold">R$ 39,90</td></tr>
+        <tr data-card-id="1"><td class="py-4 font-medium">Farmácia Saúde</td><td>Visa •••• 4821</td><td>09/10/2026</td><td><span class="status-pending">Pendente</span></td><td class="text-right font-semibold">R$ 72,30</td></tr>
+      </tbody></table></div>
+      <p id="emptyTransactions" class="hidden py-8 text-center text-sm text-slate-400">Nenhuma movimentação encontrada para este cartão.</p>
+    </section>
+    <footer class="py-8 text-center text-xs text-slate-400">NethunsPay · Protótipo acadêmico · Dados demonstrativos</footer>
+  </main>
+</div>
+
+<div id="cardModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <form id="addCardForm" class="modal-box">
+    <div class="flex items-start justify-between gap-4"><div><h2 id="modalTitle" class="text-xl font-bold">Adicionar cartão</h2><p class="mt-1 text-sm text-slate-500">Cadastre um cartão demonstrativo.</p></div><button type="button" id="closeModal" class="rounded-lg px-2 py-1 text-slate-500 hover:bg-slate-100" aria-label="Fechar">✕</button></div>
+    <label class="form-label">Nome do cartão<input name="name" required maxlength="30" placeholder="Ex.: Cartão viagens" class="form-input"></label>
+    <div class="grid grid-cols-2 gap-3"><label class="form-label">Bandeira<select name="brand" class="form-input"><option>VISA</option><option>mastercard</option></select></label><label class="form-label">Tipo<select name="type" class="form-input"><option>CRÉDITO</option><option>DÉBITO</option></select></label></div>
+    <div class="grid grid-cols-2 gap-3"><label class="form-label">Final do cartão<input name="last4" required inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="1234" class="form-input"></label><label class="form-label">Limite (R$)<input name="limit" type="number" min="0" step="0.01" value="2000" class="form-input"></label></div>
+    <label class="form-label">Titular<input name="holder" required maxlength="30" value="VICTOR GOMES" class="form-input"></label>
+    <div class="flex justify-end gap-3 pt-2"><button type="button" id="cancelModal" class="rounded-xl border px-4 py-2 text-sm">Cancelar</button><button class="rounded-xl bg-sky-600 px-4 py-2 text-sm font-semibold text-white hover:bg-sky-700" type="submit">Salvar cartão</button></div>
+  </form>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="cartoes.js"></script>
+</body>
+</html>

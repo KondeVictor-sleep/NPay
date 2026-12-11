@@ -1,0 +1,41 @@
+
+body{font-family:Inter,ui-sans-serif,system-ui,sans-serif}.sidebar{background:#111c31}.brand{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#0879d1;font-size:30px}.nav{display:block;white-space:nowrap;padding:11px 13px;margin:3px 0;border-radius:10px;color:#aab6c8;font-size:14px}.nav:hover,.nav.active{background:#0879d1;color:white}.metric,.panel{background:white;border:1px solid #e8edf3;border-radius:16px;box-shadow:0 2px 8px #0f172a08}.metric{padding:21px}.metric strong{display:block;font-size:clamp(21px,2vw,27px);font-weight:750;margin:13px 0}.metric small{font-size:12px}.metric small span{color:#94a3b8;font-weight:400}.good{color:#059669;font-weight:700}.bad{color:#e11d48;font-weight:700}.panel{padding:22px;min-width:0}.avatar{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#dbeafe;color:#075985;font-size:11px;font-weight:700}.chart{display:flex;height:245px;gap:12px}.axis{display:flex;flex-direction:column;justify-content:space-between;padding-bottom:25px;color:#94a3b8;font-size:10px}.plot{position:relative;flex:1;min-width:0}.lines{position:absolute;inset:0 0 25px;background:repeating-linear-gradient(to bottom,transparent 0,transparent calc(25% - 1px),#e8edf3 calc(25% - 1px),#e8edf3 25%)}.plot svg{position:absolute;width:100%;height:calc(100% - 25px);inset:0}.months{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;color:#94a3b8;font-size:10px}.donut{width:170px;height:170px;flex:none;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#0ea5e9 0 32%,#8b5cf6 32% 54%,#fbbf24 54% 68%,#10b981 68% 78%,#fb7185 78% 86%,#cbd5e1 86%)}.donut>div{width:112px;height:112px;border-radius:50%;background:white;display:flex;align-items:center;justify-content:center;flex-direction:column}.donut b{font-size:13px}.donut small{color:#94a3b8;font-size:11px}@media(max-width:1023px){.sidebar nav{display:flex}.nav{padding:10px 12px}}@media(max-width:520px){.panel,.metric{padding:16px}.chart{height:215px}}
+
+
+/* Módulo Cartões */
+.payment-card{position:relative;overflow:hidden;min-height:218px;border-radius:20px;padding:22px;color:white;box-shadow:0 12px 24px #0f172a1a}
+.payment-card:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #ffffff24;border-radius:50%;right:-65px;top:60px;pointer-events:none}
+.card-blue{background:linear-gradient(135deg,#075985,#0879d1 58%,#38a4e8)}
+.card-purple{background:linear-gradient(135deg,#312e81,#6d5bd0 58%,#9a82ec)}
+.chip-mark{display:grid;place-items:center;width:34px;height:27px;border:1px solid #ffffff88;border-radius:7px;color:#fff;font-size:20px}
+.card-number{font-size:clamp(17px,2vw,21px);letter-spacing:2px;font-weight:600}
+.reveal-btn{position:relative;z-index:1;border:1px solid #ffffff66;border-radius:8px;padding:4px 8px;font-size:12px}
+.card-tag{position:absolute;right:20px;top:20px;border:1px solid #ffffff70;border-radius:20px;padding:4px 9px;font-size:9px;letter-spacing:1px}
+.status-paid,.status-pending{display:inline-block;border-radius:20px;padding:4px 9px;font-size:11px;font-weight:600}
+.status-paid{background:#dcfce7;color:#15803d}.status-pending{background:#fef3c7;color:#b45309}
+.modal-backdrop{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px;background:#0f172a88}
+.modal-backdrop.hidden{display:none}
+.modal-box{width:min(100%,480px);max-height:90vh;overflow:auto;border-radius:20px;background:white;padding:24px;box-shadow:0 24px 70px #0f172a44}
+.form-label{display:block;margin-top:17px;color:#475569;font-size:13px;font-weight:600}
+.form-input{display:block;width:100%;margin-top:7px;border:1px solid #dbe2ea;border-radius:10px;background:white;padding:10px 12px;color:#1e293b;font-size:14px;outline:none}
+.form-input:focus{border-color:#0284c7;box-shadow:0 0 0 3px #0ea5e922}
+.toast{position:fixed;right:20px;bottom:20px;z-index:60;transform:translateY(20px);opacity:0;pointer-events:none;border-radius:12px;background:#14243b;padding:12px 16px;color:white;font-size:13px;box-shadow:0 8px 30px #0f172a33;transition:.2s}
+.toast.show{transform:translateY(0);opacity:1}
+
+/* Menu lateral NethunsPay */
+.sidebar{background:#111c31;display:flex;flex-direction:column;min-height:100vh;padding:0 14px 16px;z-index:20}
+.sidebar-brand{display:flex;align-items:center;gap:12px;padding:25px 12px 27px;color:#fff;text-decoration:none}
+.sidebar-brand b{display:block;font-size:21px;line-height:1.2;letter-spacing:-.5px}
+.sidebar-brand small{display:block;margin-top:5px;color:#8190a7;font-size:9px;font-weight:700;letter-spacing:1.35px}
+.sidebar-brand .brand{flex:none}
+.sidebar-label{padding:0 13px 10px;color:#71819b;font-size:9px;font-weight:800;letter-spacing:1.5px}
+.sidebar-nav{display:flex;flex-direction:column;gap:5px}
+.sidebar .nav{display:flex;align-items:center;gap:13px;min-height:44px;margin:0;padding:0 13px;border:1px solid transparent;border-radius:10px;color:#aab6c8;font-size:13px;font-weight:550;text-decoration:none;transition:background .18s,color .18s,border-color .18s}
+.sidebar .nav:hover{background:#1c2b43;color:#fff}
+.sidebar .nav.active{background:linear-gradient(100deg,#0879d1,#0969b5);border-color:#238bd7;color:#fff;box-shadow:0 5px 14px #0284c733}
+.nav-icon{display:grid;place-items:center;width:20px;flex:none;font-size:18px;line-height:1}
+.sidebar-bottom{margin-top:auto;padding-top:20px}
+.plan-card{margin:13px 2px 16px;padding:15px;border:1px solid #2b3a52;border-radius:13px;background:linear-gradient(145deg,#1c2b43,#172438)}
+.plan-card b{font-size:12px;color:#f1f5f9}.plan-card p{margin:7px 0 11px;color:#91a0b5;font-size:11px;line-height:1.5}.plan-card a{color:#38bdf8;font-size:11px;font-weight:700;text-decoration:none}.plan-card a span{margin-left:3px}
+.sidebar-user{display:flex;align-items:center;gap:10px;padding:14px 8px 0;border-top:1px solid #29364b}.sidebar-user b{display:block;color:#e2e8f0;font-size:11px}.sidebar-user small{display:block;margin-top:3px;color:#8796ac;font-size:10px}.sidebar-user .avatar{flex:none}.user-more{margin-left:auto;color:#8291a7;letter-spacing:2px}
+@media(max-width:1023px){.sidebar{min-height:0;padding:0 12px 12px}.sidebar-brand{padding:15px 8px}.sidebar-label{padding-bottom:8px}.sidebar-nav{flex-direction:row;overflow-x:auto;padding-bottom:5px}.sidebar .nav{flex:none;min-height:40px;padding:0 12px}.sidebar-bottom{display:none}}
